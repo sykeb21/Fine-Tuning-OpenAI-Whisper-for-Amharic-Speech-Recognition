@@ -1,0 +1,2 @@
+# Fine-Tuning-OpenAI-Whisper-for-Amharic-Speech-Recognition
+This repository contains a complete, memory-optimized pipeline for fine-tuning OpenAI’s Whisper automatic speech recognition (ASR) model for Amharic (አማርኛ) using limited-GPU environments such as Kaggle (&lt;16 GB VRAM).  The project focuses on stability, correctness, addressing common issues encountered when adapting Whisper to low-resource language.
